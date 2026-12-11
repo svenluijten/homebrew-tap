@@ -7,6 +7,7 @@ This is a [Homebrew](https://brew.sh) tap for tools by Sven Luijten.
 | Tool | Description |
 | --- | --- |
 | [snoei](https://github.com/svenluijten/snoei) | Prune local git branches (and their worktrees) that are no longer on the remote. |
+| [curve](https://github.com/svenluijten/curve) | Make Laravel Herd play nicely with Worktrunk and bare git repositories. |
 
 ## Install
 
